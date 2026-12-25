@@ -1,0 +1,502 @@
+/* Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #182b42;
+    background: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navigation bar */
+.navbar {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #142d48;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #2388c9;
+}
+
+.logo i {
+    color: #2388c9;
+    font-size: 17px;
+    margin-left: 4px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 34px;
+    color: #627286;
+    font-size: 14px;
+}
+
+.navbar nav a:hover,
+.text-link:hover {
+    color: #2388c9;
+}
+
+.nav-button,
+.main-button {
+    background: #2388c9;
+    color: white;
+    padding: 13px 21px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Main banner */
+.hero {
+    min-height: 490px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    background: linear-gradient(90deg, rgba(10, 31, 54, 0.88), rgba(10, 31, 54, 0.2)),
+                url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+
+.hero-content {
+    max-width: 540px;
+}
+
+.small-heading {
+    color: #2388c9;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.hero .small-heading {
+    color: #9bd7ff;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.08;
+    margin-bottom: 18px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #9bd7ff;
+}
+
+.hero-text {
+    max-width: 430px;
+    color: #e1eaf1;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main-button span,
+.search-button span,
+.text-link span {
+    margin-left: 8px;
+}
+
+.hero-note {
+    width: 155px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.13);
+    backdrop-filter: blur(8px);
+}
+
+.hero-note span {
+    color: #9bd7ff;
+    font-size: 25px;
+}
+
+.hero-note p {
+    line-height: 1.6;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* Booking form */
+.booking-section {
+    width: 84%;
+    max-width: 1160px;
+    margin: -45px auto 85px;
+    position: relative;
+    padding: 30px;
+    background: white;
+    border-radius: 13px;
+    box-shadow: 0 12px 40px rgba(24, 55, 82, 0.12);
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    letter-spacing: -0.7px;
+}
+
+.booking-form {
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 1fr 1fr auto;
+    gap: 13px;
+    align-items: end;
+    margin-top: 25px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-field label {
+    color: #65778a;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.form-field input,
+.form-field select {
+    width: 100%;
+    height: 46px;
+    padding: 0 11px;
+    border: 1px solid #dce4eb;
+    border-radius: 6px;
+    background: #fbfcfd;
+    color: #263d54;
+    font-size: 13px;
+}
+
+.search-button {
+    height: 46px;
+    border: none;
+    border-radius: 6px;
+    padding: 0 19px;
+    background: #2388c9;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-button:hover,
+.nav-button:hover,
+.main-button:hover {
+    background: #176ca5;
+}
+
+.demo-note {
+    margin-top: 13px;
+    color: #8896a4;
+    font-size: 11px;
+}
+
+/* Destination cards */
+.section-wrap {
+    width: 84%;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.destinations {
+    margin-bottom: 85px;
+}
+
+.heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    color: #2388c9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.destination-card {
+    min-height: 280px;
+    border-radius: 11px;
+    overflow: hidden;
+    display: flex;
+    align-items: end;
+    padding: 23px;
+    color: white;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.2s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.paris {
+    background-image: linear-gradient(0deg, rgba(10, 25, 42, 0.8), transparent 70%),
+                      url("https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80");
+}
+
+.bali {
+    background-image: linear-gradient(0deg, rgba(10, 25, 42, 0.8), transparent 70%),
+                      url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80");
+}
+
+.dubai {
+    background-image: linear-gradient(0deg, rgba(10, 25, 42, 0.8), transparent 70%),
+                      url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80");
+}
+
+.destination-info p {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.destination-info h3 {
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.destination-info span {
+    color: #e1eaf1;
+    font-size: 12px;
+}
+
+/* Example flight cards */
+.flights-section {
+    padding: 70px 0 80px;
+    background: #f5f8fb;
+}
+
+.deal-label {
+    color: #8291a0;
+    font-size: 12px;
+}
+
+.flight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.flight-card {
+    display: grid;
+    grid-template-columns: 1.2fr 0.7fr 1.3fr 0.7fr 0.8fr;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e8edf2;
+    border-radius: 9px;
+}
+
+.airline {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.airline-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e7f4fc;
+    color: #2388c9;
+}
+
+.airline-icon.orange {
+    background: #fff0e5;
+    color: #e68b47;
+}
+
+.airline-icon.purple {
+    background: #f0eaff;
+    color: #8062c9;
+}
+
+.airline strong,
+.airline small,
+.flight-time strong,
+.flight-time span,
+.flight-price strong,
+.flight-price small {
+    display: block;
+}
+
+.airline strong,
+.flight-time strong {
+    font-size: 14px;
+}
+
+.airline small,
+.flight-time span,
+.flight-price small {
+    margin-top: 5px;
+    color: #8997a5;
+    font-size: 11px;
+}
+
+.flight-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #8997a5;
+    font-size: 10px;
+}
+
+.flight-line span {
+    height: 1px;
+    flex: 1;
+    background: #d5e0e8;
+}
+
+.flight-line small {
+    white-space: nowrap;
+}
+
+.flight-price {
+    text-align: right;
+}
+
+.flight-price strong {
+    color: #2388c9;
+    font-size: 19px;
+    margin-top: 4px;
+}
+
+/* Footer */
+.footer {
+    min-height: 100px;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer p,
+.footer > span {
+    color: #8291a0;
+    font-size: 12px;
+}
+
+/* Make the website fit smaller screens */
+@media (max-width: 900px) {
+    .booking-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-button {
+        grid-column: span 2;
+    }
+
+    .flight-card {
+        grid-template-columns: 1fr 1fr 1.3fr 1fr;
+    }
+
+    .flight-price {
+        grid-column: 4;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .hero {
+        min-height: 460px;
+        padding: 65px 7%;
+    }
+
+    .hero-note {
+        display: none;
+    }
+
+    .booking-section,
+    .section-wrap {
+        width: 90%;
+    }
+
+    .booking-section {
+        padding: 22px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+    }
+
+    .search-button {
+        grid-column: auto;
+    }
+
+    .heading-row {
+        align-items: start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        min-height: 240px;
+    }
+
+    .flight-card {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 18px;
+    }
+
+    .flight-line {
+        grid-column: span 2;
+        grid-row: 2;
+    }
+
+    .flight-price {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

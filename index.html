@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyRoute | Find Your Flight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">Sky<span>Route</span><i>✈</i></a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#flights">Flights</a>
+        </nav>
+        <a href="#booking" class="nav-button">Book a flight</a>
+    </header>
+
+    <!-- Main welcome section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="small-heading">YOUR JOURNEY STARTS HERE</p>
+                <h1>Find your next<br><span>great escape.</span></h1>
+                <p class="hero-text">Discover new places, make memories, and get there with ease. Your next adventure is only a flight away.</p>
+                <a href="#booking" class="main-button">Explore flights <span>→</span></a>
+            </div>
+            <div class="hero-note">
+                <span>✦</span>
+                <p>New places.<br><strong>New stories.</strong></p>
+            </div>
+        </section>
+
+        <!-- Flight search form -->
+        <section class="booking-section" id="booking">
+            <div class="section-heading">
+                <p class="small-heading">LET'S GET YOU THERE</p>
+                <h2>Where would you like to go?</h2>
+            </div>
+
+            <form class="booking-form" action="#flights">
+                <div class="form-field">
+                    <label for="from">From</label>
+                    <select id="from" name="from">
+                        <option>Delhi (DEL)</option>
+                        <option>Mumbai (BOM)</option>
+                        <option>Chandigarh (IXC)</option>
+                        <option>Bengaluru (BLR)</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="to">To</label>
+                    <select id="to" name="to">
+                        <option>Goa (GOI)</option>
+                        <option>Dubai (DXB)</option>
+                        <option>Paris (CDG)</option>
+                        <option>London (LHR)</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="date">Departure</label>
+                    <input type="date" id="date" name="date">
+                </div>
+
+                <div class="form-field">
+                    <label for="travellers">Travellers</label>
+                    <select id="travellers" name="travellers">
+                        <option>1 Traveller</option>
+                        <option>2 Travellers</option>
+                        <option>3 Travellers</option>
+                        <option>4 Travellers</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="search-button">Search flights <span>→</span></button>
+            </form>
+            <p class="demo-note">This is a student website demo. Flight details and prices below are examples.</p>
+        </section>
+
+        <!-- Popular places -->
+        <section class="destinations section-wrap" id="destinations">
+            <div class="section-heading heading-row">
+                <div>
+                    <p class="small-heading">A LITTLE INSPIRATION</p>
+                    <h2>Popular destinations</h2>
+                </div>
+                <a href="#flights" class="text-link">See flights <span>→</span></a>
+            </div>
+
+            <div class="destination-grid">
+                <article class="destination-card paris">
+                    <div class="destination-info">
+                        <p>FRANCE</p>
+                        <h3>Paris</h3>
+                        <span>City of lights</span>
+                    </div>
+                </article>
+
+                <article class="destination-card bali">
+                    <div class="destination-info">
+                        <p>INDONESIA</p>
+                        <h3>Bali</h3>
+                        <span>Find your paradise</span>
+                    </div>
+                </article>
+
+                <article class="destination-card dubai">
+                    <div class="destination-info">
+                        <p>UNITED ARAB EMIRATES</p>
+                        <h3>Dubai</h3>
+                        <span>Big city energy</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Example flight deals -->
+        <section class="flights-section" id="flights">
+            <div class="section-wrap">
+                <div class="section-heading heading-row">
+                    <div>
+                        <p class="small-heading">GOOD PLACES, GOOD PRICES</p>
+                        <h2>Flight deals to explore</h2>
+                    </div>
+                    <span class="deal-label">Example fares · One way</span>
+                </div>
+
+                <div class="flight-list">
+                    <article class="flight-card">
+                        <div class="airline">
+                            <span class="airline-icon">✈</span>
+                            <div><strong>IndiGo</strong><small>6E 204</small></div>
+                        </div>
+                        <div class="flight-time"><strong>DEL</strong><span>08:30 AM</span></div>
+                        <div class="flight-line"><span></span><small>2h 20m · Direct</small><span></span></div>
+                        <div class="flight-time"><strong>GOI</strong><span>10:50 AM</span></div>
+                        <div class="flight-price"><small>Starting at</small><strong>₹4,299</strong></div>
+                    </article>
+
+                    <article class="flight-card">
+                        <div class="airline">
+                            <span class="airline-icon orange">✈</span>
+                            <div><strong>Air India</strong><small>AI 865</small></div>
+                        </div>
+                        <div class="flight-time"><strong>BOM</strong><span>11:15 AM</span></div>
+                        <div class="flight-line"><span></span><small>2h 05m · Direct</small><span></span></div>
+                        <div class="flight-time"><strong>DEL</strong><span>01:20 PM</span></div>
+                        <div class="flight-price"><small>Starting at</small><strong>₹5,150</strong></div>
+                    </article>
+
+                    <article class="flight-card">
+                        <div class="airline">
+                            <span class="airline-icon purple">✈</span>
+                            <div><strong>Vistara</strong><small>UK 981</small></div>
+                        </div>
+                        <div class="flight-time"><strong>DEL</strong><span>06:45 PM</span></div>
+                        <div class="flight-line"><span></span><small>2h 15m · Direct</small><span></span></div>
+                        <div class="flight-time"><strong>BOM</strong><span>09:00 PM</span></div>
+                        <div class="flight-price"><small>Starting at</small><strong>₹5,499</strong></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo">Sky<span>Route</span><i>✈</i></a>
+        <p>Made for curious minds and open skies.</p>
+        <span>© 2026 SkyRoute · Student project</span>
+    </footer>
+
+</body>
+</html>
